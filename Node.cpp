@@ -5,7 +5,7 @@ using namespace std;
 
 Node::Node(Student* student) {
   this->student = student;
-  next = nullptr
+  next = nullptr;
 }
 
 Node::~Node(){
