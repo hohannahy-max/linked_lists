@@ -1,3 +1,4 @@
+#include "student.h"
 #include "Node.h"
 #include <iostream>
 
@@ -17,7 +18,7 @@ Student* Node:: getStudent(){
 }
 
 void Node:: setNext(Node* newnext){
-  this->next = next;
+  this->next = newnext;
   
 }
 
